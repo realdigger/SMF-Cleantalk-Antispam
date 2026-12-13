@@ -1,7 +1,10 @@
-# SMF Antispam mod
+# Simple Machines Forum (SMF) Antispam mod
+================
+
+* **Version:** 2.38
 * **License:** GNU General Public License  
 * **Compatible with:** SMF 2.0 and up  
-* **Languages:** English, Russian  
+* **Languages:** English, Russian, Romanian  
 * **Mod page:** http://custom.simplemachines.org/mods/index.php?mod=3851
 * **Github repository:** https://github.com/CleanTalk/smf-antispam  
 * **Changelog:** https://github.com/CleanTalk/smf-antispam/blob/master/CHANGELOG  
@@ -9,6 +12,8 @@
 ### Description
 Anti-Spam by CleanTalk mod with protection against spam bots and manual spam.
 No Captcha, no questions, no counting animals, no puzzles, no math.
+
+If you find this project useful, please consider starring ⭐ it on GitHub — it helps us grow and support development!
 
 **Extension info**  
 We have developed an anti-spam extension for SMF that would provide maximum protection from spam. You can provide for your visitors a simple and convenient form of posts/registrations without annoying CAPTCHAs and puzzles. Our invisible protection blocks up to 100% of spam bots.
@@ -62,9 +67,8 @@ The CleanTalk is premium anti-spam for SMF, please look at the  pricing. We try 
 * 24/7 technical support
 * Clear statistics
 * No captcha, puzzles, etc.
-* Free mobile app
 
-Also, you can use CleanTalk app for iPhone/iPad to control anti-spam service on web-site or control comments, signups, contacts, and orders.
+CleanTalk can help replace Google reCAPTCHA on websites where user experience, conversion rate, accessibility, and privacy are important. It works silently for real visitors while blocking spam bots before they reach contact forms, comments, sign-ups, checkout pages, or moderation queues. This makes CleanTalk a practical [alternative to reCAPTCHA](https://cleantalk.org/recaptcha-alternative) for teams that want invisible anti-spam protection without adding CAPTCHA friction to the user journey.
 
 **How to install the CleanTalk anti-spam MOD**
 
@@ -75,8 +79,16 @@ Also, you can use CleanTalk app for iPhone/iPad to control anti-spam service on 
 5. Press the string [ Download ] near the module's name "Anti-spam by CleanTalk".
 6. Press the string [ Install Mod ].
 7. Press the button "Install Now" at the bottom of the page.
-8. You will be redirected to the module's settings after you install it (or you can go to the settings page manually: Admin —> Package Manager, Configuration —> Modification Settings...). Copy your access key from your CleanTalk Control Panel, setup the module and press the button "Save".
+8. You will be redirected to the module's settings after you install it (or you can go to the settings page manually: Admin —> Package Manager, Configuration —> Modification Settings —> Antispam by CleanTalk). Copy your access key from your CleanTalk Control Panel, setup the module and press the button "Save".
 Go to Dashboard to see the anti-spam status, add new websites or manage existing ones! Please check your email to get account password.
 
 **Admin Settings**  
-Mod has admin settings on page Admin - Features and options - Configuration - Modification settings
+Mod has admin settings on page Admin - Features and options - Configuration - Modification settings - Antispam by CleanTalk
+
+## Requirements
+
+* CleanTalk account https://cleantalk.org/register?product=anti-spam
+
+### Websites that trust CleanTalk!
+
+![CleanTalk Anti-Spam Rating](https://cleantalk.org/webpack/img/cleantalk_rating.png)

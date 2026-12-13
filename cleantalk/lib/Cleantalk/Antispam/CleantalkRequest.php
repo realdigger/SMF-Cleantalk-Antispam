@@ -1,19 +1,11 @@
 <?php
-/**
- * Cleantalk Request class
- *
- * @version 2.3
- * @package Cleantalk
- * @subpackage Request
- * @author Cleantalk team (welcome@cleantalk.org)
- * @copyright (C) 2014 CleanTalk team (http://cleantalk.org)
- * @license GNU/GPL: http://www.gnu.org/copyleft/gpl.html
- * @see https://github.com/CleanTalk/php-antispam 
- *
- */
 
-class CleantalkRequest
-{
+namespace Cleantalk\Antispam;
+
+/**
+ * Request class
+ */
+class CleantalkRequest {
 
      /**
      *  All http request headers
@@ -102,6 +94,12 @@ class CleantalkRequest
     public $sender_nickname = null;
 
     /**
+     * Event token
+     * @var string
+     */
+    public $event_token = null;
+
+    /**
      * Sender info JSON string
      * @var string
      */
@@ -132,10 +130,10 @@ class CleantalkRequest
     /**
      * Is enable Java Script,
      * valid are 0|1|2
-	 * Status:
-	 *  null - JS html code not inserted into phpBB templates
-	 *  0 - JS disabled at the client browser
-	 *  1 - JS enabled at the client broswer
+     * Status:
+     *  null - JS html code not inserted into phpBB templates
+     *  0 - JS disabled at the client browser
+     *  1 - JS enabled at the client broswer
      * @var int
      */
     public $js_on = null;
@@ -176,4 +174,5 @@ class CleantalkRequest
             }
         }
     }
+
 }
